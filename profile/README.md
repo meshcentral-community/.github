@@ -11,11 +11,14 @@ This space helps preserve important contributions and makes it easier for IT adm
 | [MeshCentral](https://github.com/meshcentral-community/MeshCentral)                                   | A complete web-based remote monitoring and management web site. Once setup you can install agents and perform remote desktop session to devices on the local network or over the Internet. | JavaScript | Apache-2.0 |
 | [meshbook](https://github.com/meshcentral-community/meshbook)                                         | Utility for programmatically sending commands with YAML using `pylibmeshctrl`. | Python     | GPL-3.0    |
 | [mcc](https://github.com/meshcentral-community/mcc)                                                   | MeshCentral CLI client.                                                      | Go         | MIT        |
+| [meshcentral-client-go](https://github.com/meshcentral-community/meshcentral-client-go)                                                   | Simple GUI client for MeshCentral using the WebSocket API.                                                       | Go         | MIT        |
 | [pylibmeshctrl](https://github.com/meshcentral-community/pylibmeshctrl)                               | Python implementation of `libmeshctrl`.                                      | Python     | MIT        |
 | [MeshCentral-RoutePlus](https://github.com/meshcentral-community/MeshCentral-RoutePlus)               | Port routing plugin for MeshCentral.                                         | JavaScript | Apache-2.0 |
 | [MeshCentral-ScriptTask](https://github.com/meshcentral-community/MeshCentral-ScriptTask)             | Scripting plugin for MeshCentral.                                            | JavaScript | Apache-2.0 |
 | [MeshCentral-FileDistribution](https://github.com/meshcentral-community/MeshCentral-FileDistribution) | File distribution plugin for MeshCentral.                                    | JavaScript | Apache-2.0 |
 | [MeshCentral-EventLog](https://github.com/meshcentral-community/MeshCentral-EventLog)                 | Event log plugin for MeshCentral.                                            | JavaScript | Apache-2.0 |
+| [MeshCentral-Stylish-UI](https://github.com/meshcentral-community/MeshCentral-Stylish-UI)                                                   | A modern UI theme for MeshCentral, enhancing the default interface with improved responsiveness, refined layouts, and consistent design elements.                                                       | CSS         | –         |
+| [MeshRemote](http://github.com/meshcentral-community/MeshRemote)                                                   | A native iOS management app for MeshCentral. Browse your devices, control them with remote desktop, open SSH terminals, transfer files, and send power commands.                                                       | Swift         | –         |
 
 ---
 
