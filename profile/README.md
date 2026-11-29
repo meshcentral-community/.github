@@ -36,8 +36,7 @@ We welcome new community projects, bug fixes, and improvements:
 1. **Fork** the repository you want to improve, even better - fork the original repo!
 2. **Create a feature branch** (`git checkout -b feature-name`).
 3. **Submit a Pull Request** with a clear explanation.
-4. Discuss ideas or report bugs.
-5. 
+4. Discuss **ideas** or report **bugs**.
 ---
 
 ## 📚 Resources
